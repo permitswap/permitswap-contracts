@@ -21,7 +21,7 @@ jobs:
 
       - name: cache stellar-cli
         id: cache-stellar
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.local/bin/stellar
           key: stellar-cli-${{ env.STELLAR_CLI_VERSION }}-linux-x86_64
